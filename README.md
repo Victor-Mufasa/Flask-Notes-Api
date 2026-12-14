@@ -37,8 +37,9 @@ flask-notes-api/
 │   ├── schemas.py
 │   ├── seed.py
 │   └── migrations/
-├── Pipfile
+├── requiremetnts.txt
 └── README.md
+└── LICENSE
 ```
 
 ## Entity Relationship Diagram
