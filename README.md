@@ -9,6 +9,7 @@ so the frontend can persist login across page refreshes.
 
 - [Features](#features)
 - [Project Structure](#project-structure)
+- [Entity Relationship Diagram](#entity-relationship-diagram)
 - [Installation](#installation)
 - [Running the API](#running-the-api)
 - [Endpoints](#endpoints)
@@ -39,6 +40,10 @@ flask-notes-api/
 ├── Pipfile
 └── README.md
 ```
+
+## Entity Relationship Diagram
+
+![image](assets/ERM.png)
 
 ## Installation
 
